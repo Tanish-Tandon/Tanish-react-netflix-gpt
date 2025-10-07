@@ -1,0 +1,14 @@
+<!ELEMENT college (department+)>
+<!ELEMENT department (name, hod, faculty+)>
+<!ATTLIST department id ID #REQUIRED>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT hod (#PCDATA)>
+
+<!ELEMENT faculty (fname, designation, email, phone)>
+<!ATTLIST faculty id ID #REQUIRED>
+
+<!ELEMENT fname (#PCDATA)>
+<!ELEMENT designation (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT phone (#PCDATA)>

@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Nova — Modern, Fast, Minimal</title>
+  <meta name="description" content="A modern, responsive landing page built with only HTML and CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <input id="theme-toggle" class="theme-toggle" type="checkbox" aria-label="Toggle dark mode">
+  <div class="page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">
+          <span class="brand-mark" aria-hidden="true">★</span>
+          <span class="brand-name">Nova</span>
+        </a>
+
+        <input id="nav-toggle" type="checkbox" class="nav-toggle" aria-label="Toggle navigation">
+        <label for="nav-toggle" class="hamburger" aria-hidden="true">
+          <span></span><span></span><span></span>
+          <span><span>
+          </span>
+        </label>
+
+        <nav class="site-nav">
+          <a href="#features">Features</a>
+          <a href="#showcase">Showcase</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact" class="btn btn--small">Contact</a>
+        </nav>
+
+        <label for="theme-toggle" class="theme-button" title="Toggle theme" aria-hidden="true">
+          <span class="sun">☀︎</span>
+          <span class="moon">☾</span>
+        </label>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Build fast. Look sharp. Ship confidently.</h1>
+            <p>Elegant UI without the bloat. Pure HTML and CSS crafted for performance, accessibility, and beauty.</p>
+            <div class="hero-cta">
+              <a href="#pricing" class="btn btn--primary">Get Started</a>
+              <a href="#features" class="btn btn--ghost">Explore Features</a>
+            </div>
+            <div class="hero-badges" aria-label="Highlights">
+              <span>⚡ 0 JS</span>
+              <span>🎨 Dark mode</span>
+              <span>♿ Accessible</span>
+              <span>📱 Responsive</span>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <header class="section-head">
+            <h2>Features that matter</h2>
+            <p>Thoughtful defaults with clean, scalable styles.</p>
+          </header>
+          <div class="grid features-grid">
+            <article class="card feature">
+              <div class="icon">🌗</div>
+              <h3>Auto Dark Mode</h3>
+              <p>Respects your system preference and includes a manual toggle.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🧩</div>
+              <h3>Modular Cards</h3>
+              <p>Reusable components built with CSS variables and utility classes.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🚀</div>
+              <h3>Performance First</h3>
+              <p>No JavaScript required. Minimal footprint and fast paint.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🔒</div>
+              <h3>Accessible</h3>
+              <p>Semantics, contrast, focus rings, and reduced motion support.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🧭</div>
+              <h3>Responsive</h3>
+              <p>Fluid typography, grids, and layout that adapts elegantly.</p>
+            </article>
+            <article class="card feature">
+              <div class="icon">🎯</div>
+              <h3>Utility Classes</h3>
+              <p>Helpful spacing and layout utilities for rapid composition.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="showcase" class="section section--alt">
+        <div class="container">
+          <header class="section-head">
+            <h2>Showcase</h2>
+            <p>Use cards to present work or content with subtle motion.</p>
+          </header>
+          <div class="grid showcase-grid">
+            <figure class="card shot">
+              <div class="shot-media gradient-1"></div>
+              <figcaption>
+                <h3>Gradient Gallery</h3>
+                <p>Soft, animated accents powered by pure CSS.</p>
+              </figcaption>
+            </figure>
+            <figure class="card shot">
+              <div class="shot-media gradient-2"></div>
+              <figcaption>
+                <h3>Elegant Layouts</h3>
+                <p>Grids that scale from mobile to desktop effortlessly.</p>
+              </figcaption>
+            </figure>
+            <figure class="card shot">
+              <div class="shot-media gradient-3"></div>
+              <figcaption>
+                <h3>Readable Type</h3>
+                <p>Fluid typography and comfortable line lengths.</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="container">
+          <header class="section-head">
+            <h2>Simple pricing</h2>
+            <p>Transparent tiers to get you going today.</p>
+          </header>
+          <div class="grid pricing-grid">
+            <article class="card price">
+              <h3>Starter</h3>
+              <p class="price-tag"><span class="price-currency">$</span>0</p>
+              <ul class="list">
+                <li>Basic components</li>
+                <li>Community support</li>
+                <li>MIT license</li>
+              </ul>
+              <a href="#contact" class="btn btn--ghost">Try Free</a>
+            </article>
+            <article class="card price price--highlight">
+              <div class="badge">Popular</div>
+              <h3>Pro</h3>
+              <p class="price-tag"><span class="price-currency">$</span>29</p>
+              <ul class="list">
+                <li>All components</li>
+                <li>Premium templates</li>
+                <li>Email support</li>
+              </ul>
+              <a href="#contact" class="btn btn--primary">Get Pro</a>
+            </article>
+            <article class="card price">
+              <h3>Team</h3>
+              <p class="price-tag"><span class="price-currency">$</span>99</p>
+              <ul class="list">
+                <li>Unlimited projects</li>
+                <li>Team seat management</li>
+                <li>Priority support</li>
+              </ul>
+              <a href="#contact" class="btn btn--ghost">Contact Sales</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section--alt">
+        <div class="container">
+          <header class="section-head">
+            <h2>Frequently asked questions</h2>
+            <p>Quick answers to common questions.</p>
+          </header>
+          <div class="faq">
+            <details class="card">
+              <summary>Is JavaScript required?</summary>
+              <p>No. This entire page uses only HTML and CSS.</p>
+            </details>
+            <details class="card">
+              <summary>Does it support dark mode?</summary>
+              <p>Yes. It follows your system setting and includes a manual toggle.</p>
+            </details>
+            <details class="card">
+              <summary>Is it accessible?</summary>
+              <p>Semantic tags, proper contrast, focus styles, and reduced motion support are included.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <header class="section-head">
+            <h2>Get in touch</h2>
+            <p>Have a question or want to say hello?</p>
+          </header>
+          <form class="card form" action="#" method="post">
+            <div class="grid form-grid">
+              <label class="field">
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Ada Lovelace" required>
+              </label>
+              <label class="field">
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required>
+              </label>
+              <label class="field field--full">
+                <span>Message</span>
+                <textarea name="message" rows="4" placeholder="Your message..." required></textarea>
+              </label>
+            </div>
+            <div class="form-actions">
+              <button class="btn btn--primary" type="submit">Send Message</button>
+              <p class="form-note">By sending, you agree to our <a href="#">terms</a>.</p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#">
+            <span class="brand-mark" aria-hidden="true">★</span>
+            <span class="brand-name">Nova</span>
+          </a>
+          <p class="muted">Crafted with semantics, performance, and style.</p>
+        </div>
+        <nav class="footer-nav">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-meta">
+          <p class="muted">© <span id="year">2025</span> Nova. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#" class="to-top" aria-label="Back to top">↑</a>
+  </div>
+</body>
+</html>

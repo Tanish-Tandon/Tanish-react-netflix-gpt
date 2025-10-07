@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+h1 {
+  text-align: center;
+}
+.department {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 18px;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+}
+.deptid {
+  font-size: 0.8em;
+  color: #666;
+}
+.faculty-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+.faculty-table th, .faculty-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+.faculty-table th {
+  background: #eee;
+}
+.hod {
+  margin: 6px 0;
+  font-weight: bold;
+}

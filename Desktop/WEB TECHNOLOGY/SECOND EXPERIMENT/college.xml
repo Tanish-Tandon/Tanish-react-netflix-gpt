@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Removed DOCTYPE declaration as DTD file is missing -->
+
+<?xml-stylesheet type="text/xsl" href="style.xsl"?>
+
+<college>
+    <header>Created by: <b>Tanish Tandon</b></header>
+    <department id="CSE">
+        <name>Computer Science &amp; Engineering</name>
+        <hod>Dr. A. Sharma</hod>
+        <faculty id="f101">
+            <fname>Ramesh Kumar</fname>
+            <designation>Associate Professor</designation>
+            <email>ramesh.kumar@example.edu</email>
+            <phone>+91-9876543210</phone>
+        </faculty>
+        <faculty id="f102">
+            <fname>Sneha Verma</fname>
+            <designation>Assistant Professor</designation>
+            <email>sneha.verma@example.edu</email>
+            <phone>+91-9123456780</phone>
+        </faculty>
+    </department>
+    
+    <department id="ECE">
+        <name>Electronics &amp; Communication</name>
+        <hod>Prof. K. Gupta</hod>
+        <faculty id="f201">
+            <fname>Anil Joshi</fname>
+            <designation>Professor</designation>
+            <email>anil.joshi@example.edu</email>
+            <phone>+91-9988776655</phone>
+        </faculty>
+    </department>
+</college>

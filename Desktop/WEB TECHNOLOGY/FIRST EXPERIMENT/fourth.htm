@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <style>
+    body{font-family:Arial;background:#f4f4f4;margin:20px;}
+    form{background:#fff;padding:20px;border-radius:6px;max-width:350px;margin:auto;box-shadow:0 2px 5px rgba(0,0,0,.2);}
+    label{margin-top:10px;display:block;}
+    input,button{width:100%;padding:8px;margin-top:5px;border:1px solid #ccc;border-radius:4px;}
+    button{background:#333;color:#fff;border:none;margin-top:15px;cursor:pointer;}
+    button:hover{background:#555;}
+    footer{text-align:center;margin-top:20px;font-weight:bold;}
+  </style>
+</head>
+<body>
+  <h2 style="text-align:center;">Form</h2>
+  <form onsubmit="return validate()">
+    <label>Name:<input id="name"></label>
+    <label>Email:<input id="email"></label>
+    <label>Password:<input type="password" id="password"></label>
+    <button>Submit</button>
+  </form>
+  <footer>Created by NITIN KUMAR | Roll No: 2301640130084</footer>
+
+  <script>
+    function validate(){
+      let n=name.value.trim(), e=email.value.trim(), p=password.value.trim();
+      if(!n){alert("Enter name");return false;}
+      if(!/^[^ ]+@[^ ]+\.[a-z]{2,3}$/.test(e)){alert("Invalid email");return false;}
+      if(p.length<6){alert("Password ≥ 6 chars");return false;}
+      alert("Form submitted!"); return true;
+    }
+  </script>
+</body>
+</html>
