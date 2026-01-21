@@ -1,7 +1,48 @@
 {
     "cSpell.words": [
+        "autoprefixer",
+        "bhatoore",
+        "bhature",
+        "Biryani",
+        "Cardmock",
+        "Chakra",
+        "chhole",
+        "Chole",
+        "Colour",
+        "Ejipura",
+        "fastfood",
+        "Gulab",
+        "Hyderabadi",
+        "jamun",
+        "Koramangala",
+        "Kormangala",
+        "lassi",
+        "Meghna",
+        "MERCH",
+        "Mughlai",
         "Namaste",
+        "Namereact",
+        "newg",
+        "northindian",
+        "ntjshqsv",
+        "offlinegame",
+        "popcountll",
+        "Raiting",
+        "Rasmalai",
+        "Ratnesh",
+        "Rxawards",
+        "seperate",
+        "southindian",
+        "Suraj",
+        "swiggy",
         "TANDON",
-        "TANISH"
-    ]
+        "TANISH",
+        "Vaishnavi",
+        "vmib",
+        "vxtv",
+        "WEBLINK"
+    ],
+    "files.associations": {
+        "regex": "cpp"
+    }
 }

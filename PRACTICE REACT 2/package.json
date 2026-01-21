@@ -1,0 +1,20 @@
+{
+  "name": "practice-react-2",
+  "version": "1.0.0",
+  "description": "\"PRACTICE",
+  "keywords": [],
+  "license": "ISC",
+  "author": "\"TANISH\"",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html --port 3006",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  } 
+}

@@ -1,0 +1,57 @@
+// making git available in our projects
+
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git config user.name
+Tanish-Tandon
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git config user.email
+tandontanish99@gmail.com
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git config core.editor "code --wait"
+fatal: not in a git directory
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git conifg--global core.editor "code --wait"
+git: 'conifg--global' is not a git command. See 'git --help'.
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git config --global core.editor "code --wait"
+
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git config --global core.autocrif "input"
+(base) tanishtandon@Tanishs-MacBook-Air ~ % git config --global -e
+hint: Waiting for your editor to close the file... 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

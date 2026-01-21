@@ -1,11 +1,23 @@
 {
     "cSpell.words": [
+        "Bivariate",
+        "edgecolor",
+        "figsize",
+        "fontsize",
         "kagglehub",
+        "legand",
+        "lightgreen",
         "linestyle",
         "linregress",
         "MNIST",
+        "myfunc",
+        "myline",
         "oddrationale",
+        "polyfit",
+        "suptitle",
         "tanishtandon",
+        "xlabel",
+        "ylabel",
         "ypoints"
     ]
 }

@@ -1,0 +1,51 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "This is TANISH REACT BY TANISH TANDON",
+  "keywords": [
+    "react",
+    "Tanish",
+    "react",
+    "TANISH",
+    "TANDON"
+  ],
+  "repository": {
+    "type": "git",
+    "url": " "
+  },
+  "license": "ISC",
+  "author": "\"TANISH TANDON\"",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html --port 3003",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.16",
+    "autoprefixer": "^10.4.21",
+    "buffer": "^6.0.3",
+    "parcel": "^2.16.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.16"
+  },
+  "browserslist": [
+    "last 2 version"
+  ],
+  "dependencies": {
+    "@ark-ui/react": "^5.27.1",
+    "@chakra-ui/react": "^2.8.2",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@reduxjs/toolkit": "^2.10.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "framer-motion": "^12.23.24",
+    "node-fetch": "^3.3.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.2.0",
+    "react-router-dom": "^6.30.1"
+  }
+}
+                                                                    

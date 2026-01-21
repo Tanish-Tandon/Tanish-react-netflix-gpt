@@ -1,0 +1,846 @@
+// git=tool. camera. laptop mai.  software
+// github=platform. // driver internet mai.    service
+// git bina drive or github ke chal skta hai but vice versa not true
+
+//Directory =folder
+
+//mkdir=make directory. [new folder banao]
+
+
+//cd=folder ke andar jane ka command
+
+// ls/dir  folder ke andar kya hai dekhne ka command
+
+// cd.. bahar anaa
+
+
+
+//Hidden files bhi dekhna:
+//ls -a
+
+
+
+
+
+
+
+
+
+
+//🎯 Real-life full example (IMPORTANT)
+
+//Exactly jo tumne kiya tha 👇
+
+cd Desktop
+mkdir learngit
+cd learngit
+mkdir gitone gittwo gitthree
+ls
+
+
+Output:
+
+gitone  gittwo  gitthree
+
+
+
+🧠 Easy trick yaad rakhne ke liye
+
+mkdir → folder banao
+
+cd → andar/bahar jao
+
+ls → dekho kya hai
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.
+
+🔹 Version Control System (VCS) ka matlab
+
+Version Control System = “Changes ko yaad rakhne wala system”
+
+Simple Hindi me:
+
+Jo system file/code ke har change ka record rakhe
+
+
+📘 Real-life example (BEST)
+📝 Exam notebook
+
+Page 1 → First answer
+
+Page 2 → Improved answer
+
+Page 3 → Final answer
+
+Har page = ek version
+
+👉 Tum purana page phaadte nahi
+👉 Tum history sambhaal ke rakhte ho
+
+Yehi kaam VCS karta hai
+
+
+
+
+
+
+
+
+
+
+
+
+git status. cureent status ke liye
+
+
+ls -la for hidden folder
+
+
+
+cd.. bahar anaa
+
+
+
+
+git init karte hi yeh .git ek hiddin folder to keep history of all files and folders 
+
+
+cd .git isme sabh internal files hoti hai git ki kuch harkat na karna vrna git ki history vagera delet ho skti hai
+
+
+
+
+
+
+// commit [check point like game]
+
+
+// write - add - commit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🔹 Git commit kya hota hai?
+
+Commit = save point / snapshot
+
+Matlab:
+Code ka ek version permanently save kar dena
+
+Jaise:
+
+Game me checkpoint
+
+Phone me Save button
+
+🧠 Real-life example
+
+Socho tum assignment likh rahe ho:
+
+10 lines likhi → save
+
+20 lines likhi → save
+
+Final → save
+
+Har save = ek commit
+
+💻 Practical example (step-by-step)
+1️⃣ File banao / change karo
+touch index.html
+
+
+Edit karo (maan lo):
+
+<h1>Hello Git</h1>
+
+2️⃣ Git ko batao “ye changes important hain”
+git add index.html
+
+
+👉 Ye staging area me daal deta hai
+
+3️⃣ Commit karo (SAVE)
+git commit -m "add heading to index"
+
+
+🎉 Commit done
+
+🔍 Check karo
+git status
+
+
+Output:
+
+nothing to commit, working tree clean
+
+🧠 Commit ke andar kya hota hai?
+
+Ek commit me:
+
+File ka snapshot
+
+Author name
+
+Date & time
+
+Message
+
+Previous commit ka reference
+
+⚠️ Common beginner mistakes
+
+❌ git commit bina git add
+❌ Message unclear: "update"
+❌ Har choti line pe commit ❌ / sab kuch ek hi commit ❌
+
+✅ Best practice (industry)
+
+✔️ Small, meaningful commits
+✔️ Clear message
+
+Example messages:
+
+add login form
+
+fix navbar bug
+
+update README
+
+🏁 One-line summary
+
+Commit = code ka permanent save point
+
+
+
+
+
+
+
+
+
+
+git add . [make trackable] // stagging area mai aega yeh bataega kisko track kar rhe hai kisko nhi
+git add . [all files add no matter]
+git add textone.txt only this file add
+
+ 
+
+
+  (use "git rm --cached <file>..." to unstage)
+
+
+
+
+
+Commit = save point
+
+
+git log = save points ki list
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+cd Desktop
+mkdir learngit
+cd learngit
+pwd
+
+/Users/tanishtandon/Desktop/learngit
+mkdir gitone gittwo gitthree
+ls
+gitone		gitthree	gittwo
+git --version
+git version 2.50.1 (Apple Git-155)
+ ls
+gitone		gitthree	gittwo
+git status 
+fatal: not a git repository (or any of the parent directories): .git
+ls
+gitone		gitthree	gittwo
+cd gitone/
+ls
+ls -la
+total 0
+drwxr-xr-x@ 2 tanishtandon  staff   64 18 Jan 15:14 .
+drwxr-xr-x@ 5 tanishtandon  staff  160 18 Jan 15:14 ..
+git status
+fatal: not a git repository (or any of the parent directories): .git
+ git init
+Initialized empty Git repository in /Users/tanishtandon/Desktop/learngit/gitone/.git/
+git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+cd ..
+ls
+gitone		gitthree	gittwo
+cd gitone/
+ls
+ls -la
+total 0
+drwxr-xr-x@ 3 tanishtandon  staff   96 18 Jan 16:21 .
+drwxr-xr-x@ 5 tanishtandon  staff  160 18 Jan 15:14 ..
+drwxr-xr-x@ 9 tanishtandon  staff  288 18 Jan 16:21 .git
+cd .git
+ls
+config		HEAD		info		refs
+description	hooks		objects
+cd ..
+ls
+  pwd
+/Users/tanishtandon/Desktop/learngit/gitone
+git status
+On branch main
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+touch testone.txt testtwo.txt
+ls
+testone.txt	testtwo.txt
+pwd
+/Users/tanishtandon/Desktop/learngit/gitone
+code .
+git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	testone.txt
+	testtwo.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+git add testone.txt 
+git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   testone.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	testtwo.txt
+
+git commit -m "add file one"
+[main (root-commit) 6c8d5dc] add file one
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 testone.txt
+ git status 
+On branch main
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	testtwo.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+git add testtwo.txt
+git status 
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	new file:   testtwo.txt
+
+git commit
+Aborting commit due to empty commit message.
+ git log
+commit 6c8d5dccb0e84cc7c500d9aff449d4f7916e0d26 (HEAD -> main)
+Author: Tanish-Tandon <tandontanish99@gmail.com>
+Date:   Sun Jan 18 17:26:30 2026 +0530
+
+    add file one
+git log --oneline 
+6c8d5dc (HEAD -> main) add file one
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+❗ Agar username/email set hi nahi hai?
+
+To commit karte time error aata hai.
+Set karne ke liye (IMPORTANT):
+
+git config --global user.name "Tanish Tandon"
+git config --global user.email "tanishtandon@gmail.com"
+
+
+
+
+
+
+
+❗ Agar username/email set hi nahi hai?
+
+To commit karte time error aata hai.
+Set karne ke liye (IMPORTANT):
+
+git config --global user.name "Tanish Tandon"
+git config --global user.email "tanishtandon@gmail.com"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+touch index.html
+git branch -m main master
+
+
+
+
+
+
+
+
+
+
+🧠 Breakdown (ek-ek part)
+git config --global core.editor "code --wait"
+
+
+git config → Git ki settings change karna
+
+--global → poore system ke liye (sab projects)
+
+core.editor → Git ka default editor
+
+"code --wait" → VS Code open karo aur Git ko wait karne do
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.gitignore  have some apis and environment variables which cant be ignore which is important
+.env
+node_modules/
+.vscode/
+
+
+
+
+
+
+
+git commit
+ git add .
+
+ 👇
+
+🔹 touch testthree.txt kya karta hai?
+
+touch → file banata hai
+
+testthree.txt → nayi text file ka naam
+
+👉 Result: ek nayi empty file ban gayi
+
+
+git log --oneline
+6c8d5dc (HEAD -> main) add file one
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+🧪 Test to confirm (1 minute)
+
+Run this:
+
+echo "new line" >> index.html
+git status
+
+
+Agar dikhe:
+
+modified: index.html
+
+
+👉 Matlab sab sahi samajh aa gaya 😄
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
+
+
+
+
+
+
+
+
+🔁 Git ka COMPLETE FLOW (end-to-end)
+1️⃣ MODIFIED
+
+👉 File change ki, save ki, but Git ko abhi bola nahi
+
+git status
+
+modified: index.html
+
+
+📌 Meaning:
+
+“File badli hai, par abhi ready nahi hai commit ke liye”
+
+2️⃣ STAGED
+
+👉 Git ko bola: “is change ko next commit me daalna”
+
+git add index.html
+
+git status
+
+Changes to be committed:
+  modified: index.html
+
+
+📌 Meaning:
+
+“Change final hai, commit karne ke liye ready”
+
+3️⃣ COMMITTED
+
+👉 Change permanently Git history me save
+
+git commit -m "updated index.html"
+
+git status
+
+nothing to commit, working tree clean
+
+
+📌 Meaning:
+
+“Ab ye change Git ke record me safe hai”
+
+🔄 PHIR KYA? (Most Important Part)
+Answer: Cycle repeat hota hai
+
+Jab bhi tum:
+
+file dubara edit karoge
+
+save karoge
+
+👉 State wapas MODIFIED ho jaati hai
+
+MODIFIED → STAGED → COMMITTED → MODIFIED → ...
+
+🧠 Visual Memory Trick (Interview level)
+Edit file
+   ↓
+Modified
+   ↓ git add
+Staged
+   ↓ git commit
+Committed
+   ↓ edit again
+Modified (again)
+
+🔥 Real-life example
+# edit index.html
+git status        # modified
+
+git add index.html
+git status        # staged
+
+git commit -m "first update"
+git status        # clean
+
+# edit index.html again
+git status        # modified again
+
+⚠️ Extra (VERY useful)
+❌ Staged se wapas Modified
+git restore --staged index.html
+
+❌ Modified change hataana
+git restore index.html
+
+🧠 One-line final answer (yaad kar lo)
+
+Modified = change kiya
+Staged = commit ke liye select kiya
+Committed = history me save kiya
+Phir dubara edit → modified -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+“Hum feature branch me bhej dete hain” ka matlab
+
+👉 Haan, hum new kaam / experiment / feature ko
+feature branch me bhejte (karte) hain, NOT directly in main.
+
+Kyun?
+
+main branch safe & stable rehni chahiye
+
+Feature branch me:
+
+galti ho sakti hai
+
+incomplete code ho sakta hai
+
+experiments hote hain
+
+🔁 Real workflow (industry standard)
+1️⃣ Main branch clean hoti hai
+git checkout main
+git status
+
+2️⃣ Feature branch banao
+git checkout -b feature-login
+
+
+Ab:
+
+main        → stable
+feature-login → new work
+
+3️⃣ Feature branch me kaam + checkpoints
+# code change
+git add .
+git commit -m "login page added"
+
+
+👉 Ye commit sirf feature branch me hai
+
+4️⃣ Jab feature ready ho jaaye
+git checkout main
+git merge feature-login
+
+
+👉 Ab feature safely main me aa gaya ✅
+
+🧠 Important rule (VERY IMPORTANT)
+
+❌ Directly main me kaam nahi karte
+✅ Feature branch → merge → main
+
+🧪 Short analogy (easy memory)
+
+main = exam answer sheet
+
+feature branch = rough notebook
+
+Pehle rough → check → phir final sheet ✍️
+
+💥 Agar feature fail ho jaaye?
+
+No tension 😎
+Bas branch delete:
+
+git branch -d feature-login
+
+
+Main bilkul safe rahegi.
+
+🧠 One-line summary (lock this)
+
+
+New feature hamesha feature branch me develop hota hai, main branch me sirf final code jata hai. -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

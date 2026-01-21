@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/tanishtandon/Desktop/STL/code'
+relocations:     []
+...
